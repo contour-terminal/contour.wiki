@@ -9,7 +9,8 @@ sudo apt install g++ cmake
 ### Install package dependencies
 
 ```
-apt install libfreetype6-dev libglew-dev libglfw3-dev libglm-dev libfontconfig1-dev libharfbuzz-dev
+apt install libfreetype6-dev libglew-dev libglfw3-dev libglm-dev \
+            libfontconfig1-dev libharfbuzz-dev
 ```
 
 ### Building
@@ -19,8 +20,9 @@ git clone --recursive https://github.com/christianparpart/libterminal.git
 cd libterminal/
 mkdir build/
 cd build/
-cmake .. -DCMAKE_BUILD_TYPE=Release -DLIBTERMINAL_COVERAGE=OFF -DYAML_CPP_BUILD_TESTS=OFF \
-         -DYAML_CPP_BUILD_TOOLS=OFF -DYAML_CPP_BUILD_CONTRIB=OFF -DYAML_CPP_INSTALL=OFF
+cmake .. -DCMAKE_BUILD_TYPE=Release -DLIBTERMINAL_COVERAGE=OFF \
+         -DYAML_CPP_BUILD_TESTS=OFF -DYAML_CPP_BUILD_TOOLS=OFF \
+         -DYAML_CPP_BUILD_CONTRIB=OFF -DYAML_CPP_INSTALL=OFF
 make
 ```
 
