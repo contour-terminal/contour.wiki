@@ -3,14 +3,14 @@
 ### Installing Toolchain
 
 ```
-sudo apt install g++ cmake
+sudo apt install g++ cmake make git
 ```
 
 ### Install package dependencies
 
 ```
-apt install libfreetype6-dev libglew-dev libglfw3-dev libglm-dev \
-            libfontconfig1-dev libharfbuzz-dev
+sudo apt install libfreetype6-dev libglew-dev libglfw3-dev libglm-dev \
+                 libfontconfig1-dev libharfbuzz-dev
 ```
 
 ### Building
