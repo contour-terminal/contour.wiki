@@ -20,7 +20,7 @@ git clone --recursive https://github.com/christianparpart/contour.git
 cd contour/
 mkdir build/
 cd build/
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCONTOUR_COVERAGE=OFF \
+cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCONTOUR_COVERAGE=OFF \
          -DYAML_CPP_BUILD_TESTS=OFF -DYAML_CPP_BUILD_TOOLS=OFF \
          -DYAML_CPP_BUILD_CONTRIB=OFF -DYAML_CPP_INSTALL=OFF
 make
