@@ -29,5 +29,5 @@ make
 ### Running Contour
 
 ```
-./src/contour/contour --config="../src/contour/contour.yaml"
+./src/contour/contour --config="../src/contour/contour.yml"
 ```
