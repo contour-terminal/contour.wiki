@@ -1,7 +1,7 @@
 ### Install dependencies
 
 ```sh
-pacman -S qt5-base fontconfig harfbuzz lib-glvnd
+pacman -S qt5-base fontconfig harfbuzz libglvnd
 ```
 
 ### Get the sources
