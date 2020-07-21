@@ -53,4 +53,6 @@ Synchronized output is merely implementing the feature as inspired by iTerm2 syn
 
 Use `CSI ? 2001 h` to enable batching output commands into a command queue.
 
-And when done with your current frame, call `CSI ? 2001 l` to disable batching, implicitly causing to flush whatever was batched into the command queue before.
+Use `CSI ? 2001 l` do when done with your current frame rendering, implicitly causing to flush the command queue.
+
+While I am personally strongly against using `DCS` (due to its rare use and documentation), the [terminal-wg](https://gitlab.freedesktop.org/terminal-wg/specifications/-/merge_requests/2) group hasn't come up to a conclusion yet on what to use. When a final agreement is found, then contour will gracefully switch to and document the agreed VT sequence.
