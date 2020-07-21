@@ -1,5 +1,10 @@
 # VT Sequence Extensions
 
+* [Vertical Line Markers](#vertical-line-markers)
+* [Synchronized Output](#synchronized-output)
+
+<a name="vertical-line-markers"/>
+
 ## Vertical Line Markers
 
 Suppose you type a lot in the terminal, and I bet you do. Some commands may have inconveniently long
@@ -46,6 +51,8 @@ prompt_setmark() {
 # extending existing PS1
 export PS1="`prompt_setmark`${PS1}"
 ```
+
+<a name="synchronized-output"/>
 
 ## Synchronized Output
 
