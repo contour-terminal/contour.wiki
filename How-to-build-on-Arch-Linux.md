@@ -1,7 +1,7 @@
 ### Install dependencies
 
 ```sh
-pacman -S qt5-base fontconfig harfbuzz libglvnd
+pacman -S qt5-base fontconfig harfbuzz libglvnd boost extra-cmake-modules
 ```
 
 ### Get the sources
