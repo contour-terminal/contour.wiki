@@ -76,8 +76,24 @@ export PS1="`prompt_setmark`${PS1}"
 
 Synchronized output is merely implementing the feature as inspired by iTerm2 synchronized output, except that it's not using the rare DCS but rather the well known `DECSM` and `DECRM`.
 
-Use `CSI ? 2001 h` to enable batching output commands into a command queue.
+Use `CSI ? 2026 h` to enable batching output commands into a command queue.
 
-Use `CSI ? 2001 l` do when done with your current frame rendering, implicitly causing to flush the command queue.
+Use `CSI ? 2026 l` do when done with your current frame rendering, implicitly causing to flush the command queue.
 
-While I am personally strongly against using `DCS` (due to its rare use and documentation), the [terminal-wg](https://gitlab.freedesktop.org/terminal-wg/specifications/-/merge_requests/2) group hasn't come up to a conclusion yet on what to use. When a final agreement is found, then contour will gracefully switch to and document the agreed VT sequence.
+While I am personally strongly against using `DCS` (due to its rare use, buggy terminals and clients), the [terminal-wg](https://gitlab.freedesktop.org/terminal-wg/specifications/-/merge_requests/2) group hasn't come up to a conclusion yet on what to use. 
+
+### Adoption State
+
+| Support | Terminal   | Notes  |
+|---------|------------|--------|
+| n/a     | xterm.js   |        |
+| n/a     | Windows Terminal | Proof-of-concept implementation by @j4james exists |
+| ✅      | Contour    | |
+| ✅      | mintty     | |
+| unknown | iTerm2     | Considers using CSI mode ?2026 (not implemented yet?) | 
+| n/a     | Kitty      | | |
+| unknown | Wezterm    | | |
+| unknown | Alacritty  | | |
+| unknown | VTE / gnome-terminal |
+| ✅      | Jexer      | |
+| unknown | notcurses  | |
