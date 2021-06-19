@@ -97,3 +97,4 @@ While I am personally strongly against using `DCS` (due to its rare use, buggy t
 | unknown | VTE / gnome-terminal |
 | ✅      | Jexer      | |
 | unknown | notcurses  | |
+| ✅      | foot |  terminal emulator https://codeberg.org/dnkl/foot
