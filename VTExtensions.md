@@ -91,7 +91,7 @@ While I am personally strongly against using `DCS` (due to its rare use, buggy t
 
 ### Adoption State
 
-| Support | Terminal   | Notes  |
+| Support | Terminal/Tookit/App   | Notes  |
 |---------|------------|--------|
 | n/a     | xterm.js   |        |
 | n/a     | Windows Terminal | Proof-of-concept implementation by @j4james exists |
