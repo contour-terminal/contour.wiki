@@ -99,7 +99,7 @@ While I am personally strongly against using `DCS` (due to its rare use, buggy t
 | ✅      | mintty     | |
 | unknown | iTerm2     | Considers using CSI mode ?2026 (not implemented yet?) | 
 | n/a     | Kitty      | |
-| unknown | Wezterm    | see tracker: https://github.com/wez/wezterm/issues/882 |
+| not yet | Wezterm    | see tracker: https://github.com/wez/wezterm/issues/882 |
 | unknown | Alacritty  | |
 | unknown | VTE / gnome-terminal |
 | ✅      | Jexer      | |
