@@ -76,6 +76,13 @@ export PS1="`prompt_setmark`${PS1}"
 
 Synchronized output is merely implementing the feature as inspired by iTerm2 synchronized output, except that it's not using the rare DCS but rather the well known `DECSM` and `DECRM`.
 
+### Feature detection
+
+Use `CSI ? 2026 $ p` to query the state of the (DEC) mode `2026`. This works for any private mode number. If you get nothing back (DECRQM not implemented at all) or you get back a `CSI ? 2026 ; 0 $ y` then synchronized output is not supported.
+See https://vt100.net/docs/vt510-rm/DECRQM.html for more details.
+
+### Using the feature
+
 Use `CSI ? 2026 h` to enable batching output commands into a command queue.
 
 Use `CSI ? 2026 l` do when done with your current frame rendering, implicitly causing to flush the command queue.
