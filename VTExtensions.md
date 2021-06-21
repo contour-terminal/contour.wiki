@@ -79,7 +79,7 @@ Synchronized output is merely implementing the feature as inspired by iTerm2 syn
 ### Feature detection
 
 Use `CSI ? 2026 $ p` to query the state of the (DEC) mode `2026`. This works for any private mode number. If you get nothing back (DECRQM not implemented at all) or you get back a `CSI ? 2026 ; 0 $ y` then synchronized output is not supported.
-See https://vt100.net/docs/vt510-rm/DECRQM.html for more details.
+See [DECRQM](https://vt100.net/docs/vt510-rm/DECRQM.html) (request) and [DECRPM](https://vt100.net/docs/vt510-rm/DECRPM.html) (response) for more details.
 
 ### Using the feature
 
