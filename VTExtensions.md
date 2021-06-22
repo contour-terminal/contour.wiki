@@ -3,6 +3,7 @@
 * [Clickable Links](#clickable-links)
 * [Vertical Line Markers](#vertical-line-markers)
 * [Synchronized Output](#synchronized-output)
+* [Buffer Capture](#buffer-capture)
 
 <a name="clickable-links"/>
 
@@ -105,3 +106,12 @@ While I am personally strongly against using `DCS` (due to its rare use, buggy t
 | ✅      | Jexer      | |
 | WIP | notcurses  | see tracker: https://github.com/dankamongmen/notcurses/issues/1582 |
 | ✅      | foot |  terminal emulator https://codeberg.org/dnkl/foot
+
+
+<a name="buffer-capture"/>
+
+## Buffer Capture
+
+The screen buffer can be captured via VT sequence suitable for shell integration, such as `fzf`.
+
+TODO: Add CSI sequence descriptions here.
