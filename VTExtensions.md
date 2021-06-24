@@ -102,7 +102,7 @@ While I am personally strongly against using `DCS` (due to its rare use, buggy t
 | n/a     | Kitty      | |
 | not yet | Wezterm    | see tracker: [wezterm#882](https://github.com/wez/wezterm/issues/882) |
 | unknown | Alacritty  | |
-| unknown | VTE / gnome-terminal |
+| unknown | VTE / gnome-terminal | see tracker: [gitlab/vte#15](https://gitlab.gnome.org/GNOME/vte/-/issues/15) |
 | ✅      | Jexer      | |
 | ✅      | notcurses  | see tracker: [notcurses#1582](https://github.com/dankamongmen/notcurses/issues/1582) |
 | ✅      | foot |  terminal emulator https://codeberg.org/dnkl/foot
