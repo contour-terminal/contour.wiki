@@ -95,7 +95,7 @@ While I am personally strongly against using `DCS` (due to its rare use, buggy t
 | Support | Terminal/Tookit/App   | Notes  |
 |---------|------------|--------|
 | n/a     | xterm.js   | see tracker [xterm.js#3375](https://github.com/xtermjs/xterm.js/issues/3375) |
-| n/a     | Windows Terminal | Proof-of-concept implementation by @j4james exists |
+| n/a     | Windows Terminal | Proof-of-concept implementation by @j4james exists; tracker: [wt#8331](https://github.com/microsoft/terminal/issues/8331)  |
 | ✅      | Contour    | |
 | ✅      | mintty     | |
 | unknown | iTerm2     | Considers using CSI mode ?2026 (not implemented yet?) | 
