@@ -104,7 +104,7 @@ While I am personally strongly against using `DCS` (due to its rare use, buggy t
 | unknown | Alacritty  | |
 | unknown | VTE / gnome-terminal |
 | ✅      | Jexer      | |
-| WIP | notcurses  | see tracker: https://github.com/dankamongmen/notcurses/issues/1582 |
+| ✅      | notcurses  | see tracker: https://github.com/dankamongmen/notcurses/issues/1582 |
 | ✅      | foot |  terminal emulator https://codeberg.org/dnkl/foot
 
 
