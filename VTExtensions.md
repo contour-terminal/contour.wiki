@@ -73,6 +73,11 @@ export PS1="`prompt_setmark`${PS1}"
 
 <a name="synchronized-output"/>
 
+## Synchronized Output
+
+Synchronized output is merely implementing the feature as inspired by iTerm2 synchronized output,
+except that it's not using the rare DCS but rather the well known `DECSM` and `DECRM`.
+
 I have moved this spec to a [dedicated page](https://gist.github.com/christianparpart/d8a62cc1ab659194337d73e399004036).
 
 <a name="buffer-capture"/>
