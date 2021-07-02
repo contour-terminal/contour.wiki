@@ -7,7 +7,7 @@ pacman -S qt5-base fontconfig harfbuzz libglvnd boost extra-cmake-modules
 ### Get the sources
 
 ```sh
-git clone https://github.com/christianparpart/contour.git --recursive
+git clone https://github.com/contour-terminal/contour.git --recursive
 ```
 
 ### Build
