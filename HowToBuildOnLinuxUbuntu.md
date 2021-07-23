@@ -16,7 +16,7 @@ sudo apt install libfreetype6-dev libglew-dev libglfw3-dev libglm-dev \
 ### Building
 
 ```
-git clone --recursive https://github.com/contour-terminal/contour.git
+git clone https://github.com/contour-terminal/contour.git
 cd contour/
 mkdir build/
 cd build/
