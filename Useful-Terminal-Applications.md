@@ -1,6 +1,8 @@
 The is also serves as a list that show off what a terminal is capable of:
 
-* [notcurses](https://github.com/dankamongmen/notcurses) (its demo)
-* [chafa](https://github.com/hpjansson/chafa)
-* [libsixel](https://github.com/saitoha/libsixel)'s `img2sixel` program
-* [Byobu](https://www.byobu.org/) window manager for the terminal
+* [notcurses](https://github.com/dankamongmen/notcurses) (C/C++) (its demo)
+* [chafa](https://github.com/hpjansson/chafa) (C) - a terminal image viewer
+* [timg](https://github.com/hzeller/timg) (C++) - a terminal image and video viewer
+* [libsixel](https://github.com/saitoha/libsixel)'s  (C) - `img2sixel` program
+* [pastel](https://github.com/sharkdp/pastel) (Rust) - a command-line tool to generate, analyze, convert and manipulate colors
+* [Byobu](https://www.byobu.org/) - window manager for the terminal
